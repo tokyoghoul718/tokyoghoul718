@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm TokyoGhoul718
 
-<!--
-**tokyoghoul718/tokyoghoul718** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Help Desk / SOC Tier 1 professional with **Security+**, **CySA+**, **Linux Essentials**, and an **active Secret clearance**.
 
-Here are some ideas to get you started:
+## Current Focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Building hands-on Linux labs
+* Strengthening troubleshooting skills
+* Creating GitHub portfolio projects
+* Preparing for Microsoft and Azure fundamentals
+* Growing toward Help Desk, SOC Tier 1, and DoD-focused IT roles
+
+## Certifications
+
+* CompTIA Security+
+* CompTIA CySA+
+* LPI Linux Essentials
+
+## Skills I'm Building
+
+* Linux fundamentals
+* Help desk troubleshooting
+* Documentation and ticket-style notes
+* Networking basics
+* Blue team investigation habits
+* Active Directory fundamentals
+* Microsoft environment fundamentals
+
+## Current Projects
+
+* Linux Help Desk Basics
+* Linux Troubleshooting Ticket Lab
+* Active Directory Help Desk Lab
+
+## Goal
+
+My goal is to build strong IT and cybersecurity foundations through hands-on labs, documentation, and practical projects that support Help Desk, SOC Tier 1, and future system administration growth.
+
+## Portfolio in Progress
+
+I am currently building and documenting projects here on GitHub as part of a structured 90-day development plan.
